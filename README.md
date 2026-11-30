@@ -421,6 +421,7 @@
 
 | 资源名称 | 类别 | 网盘链接 |
 |---------|------|---------|
+| [资料星球](https://resources.packscena.com/) · 公考合集 | 公考备考，目录展示部分条目；保存需登录夸克，分享未逐项验证 | [查看资料目录和领取说明](https://resources.packscena.com/resources/resource-2ac1bb0b47c0/) |
 | 📰 **时政➕政治理论合集** | 时政/申论素材 | [点击保存](https://pan.quark.cn/s/222a2529bb37) |
 | 📝 **公考刷题合集** | 行测刷题 | [点击保存](https://pan.quark.cn/s/2f653e589072) |
 | 🧠 **大神复盘** | 经验分享 | [点击保存](https://pan.quark.cn/s/c970adaf225e) |
